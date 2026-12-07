@@ -1,1 +1,0 @@
-import{a as e,r as t}from"./engine.DsnqZkhA.js";var n=document.querySelector(`[data-fcta]`),r=n?.querySelector(`[data-fcta-img]`);n&&r&&!e()&&t(e=>{let t=n.getBoundingClientRect();if(t.bottom<0||t.top>innerHeight)return;let i=Math.min(1,Math.max(0,(innerHeight-t.top)/(innerHeight+t.height)));r.style.transform=`translate3d(0, ${(i-.5)*-6}%, 0) scale(1.06)`});
